@@ -100,6 +100,30 @@ settling. It fails to converge causing the algorithm to oscillate.
 
 ![Big learning rate](resources/big_learning_rate.png)
 
+
+## Final formulas
+
+After calculating the derivative of $J\bigl(θ_0, θ_1\bigr)$ and taking into account the learning rate, we obtain these two
+formulas that will be used to respectively update $θ_0$ and $θ_1$ :
+
+$$
+tmpθ_0 =
+learningRate
+\times
+\frac{1}{m}
+\sum_{i=0}^{m-1}
+\bigl(f(x^i) - y^i\bigr)
+$$
+
+$$
+tmpθ_1 =
+learningRate
+\times
+\frac{1}{m}
+\sum_{i=0}^{m-1}
+\Bigl(\bigl(f(x^i) - y^i\bigr) \times y^i\Bigr)
+$$
+
 ### Sources
 
 - [Oracle - What Is Machine Learning?](https://www.oracle.com/uk/artificial-intelligence/machine-learning/what-is-machine-learning/)
