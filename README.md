@@ -11,6 +11,7 @@
 
 - `make train` : Starts the training program.
 - `make predict` : Starts the prediction program to test the training.
+- `make precision` : Starts the precision program to see the training's coefficient of determination.
 - `make clean` : Deletes *training_results.json*.
 - `make fclean` : Deletes \__pycache\__ and *venv* directories aswell as _training_results.json_.
 
@@ -146,3 +147,4 @@ $$
 - [Stanford CS229: Machine Learning - Linear Regression and Gradient Descent](https://www.youtube.com/watch?v=4b4MUYve_U8)
 - [GeeksforGeeks - What is Gradient Descent](https://www.geeksforgeeks.org/data-science/what-is-gradient-descent/)
 - [Normalized Nerd - Standardization vs Normalization Clearly Explained!](https://www.youtube.com/watch?v=sxEqtjLC0aM)
+- [Wikipedia - Coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination)

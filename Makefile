@@ -1,6 +1,7 @@
 # Paths names
 TRAINING_FILE = train.py
 PREDICT_FILE = predict.py
+PRECISION_FILE = precision.py
 SHARED_VALUES_FILE = training_results.json
 REQUIREMENTS_FILE = requirements.txt
 VENV_DIR = venv
@@ -24,6 +25,9 @@ train: venv
 
 predict: venv
 	$(VENV_EXEC) $(PREDICT_FILE)
+
+precision: venv
+	$(VENV_EXEC) $(PRECISION_FILE)
 
 clean:
 	rm -rf $(SHARED_VALUES_FILE)
