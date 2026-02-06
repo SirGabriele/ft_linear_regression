@@ -1,5 +1,19 @@
 # ft_linear_regression
 
+## Getting started
+
+### Requirements
+
+- python3.10
+- make
+
+### Available commands
+
+- `make train` : Starts the training program.
+- `make predict` : Starts the prediction program to test the training.
+- `make clean` : Deletes *training_results.json*.
+- `make fclean` : Deletes \__pycache\__ and *venv* directories aswell as _training_results.json_.
+
 ## Objective
 
 The aim of this project is to introduce you to the basic concepts behind machine learning.
@@ -56,18 +70,18 @@ The smaller the difference is, the better the parameters fit the data set. There
 this loss.
 
 The loss function is the average error over the entire data set. Each element `i` is associated with two values :
-- `f(xⁱ)` : the model's prediction value
-- `yⁱ` : the actual data set value
+- $f(x^i)$ : the model's prediction value
+- $x^i$ : the actual data set value
 
-For each element, the difference `f(xⁱ) - yⁱ` is squared to obtain only positive values and to give more importance to 
-larger errors. A factor of one half is applied to simplify future calculations. We can represent the mean of all squared 
-errors as follows :
+For each element, the difference $f(x^i) - x^i$ is squared to obtain only positive values and to give more importance to 
+larger errors. A factor of one half is applied to simplify future calculations. This method is called the 
+**mean squared error**. We can represent the mean of all squared errors as follows :
 
 $$
 J\bigl(θ_0, θ_1\bigr) = 
 \frac{1}{2m}
 \sum_{i=0}^{m-1}
-\bigl(f(x^i) - y^i\bigr)^2
+\bigl(f(x^i) - x^i\bigr)^2
 $$
 
 This function measures how well a given pair $(θ_0, θ_1)$ fits the data.
@@ -86,19 +100,19 @@ This algorithm can find the minimum error by iteratively moving in the direction
 Between each iteration the parameters are updated by a constant value which is called the **learning rate**. It is essential to 
 determine how quickly or slowly the algorithm converges towards the minimum of the loss function.
 
-![Gradient descent](resources/gradient_descent.gif)
+![Gradient descent](resource/gradient_descent.gif)
 
 ### Learning rate
 
 If the learning rate is too small, the algorithm will take tiny steps during iteration and converge very slowly. This can significantly increase training 
 time and computational cost especially for large data sets.
 
-![Low learning rate](resources/low_learning_rate.png)
+![Low learning rate](resource/low_learning_rate.png)
 
 If the learning rate is too big, the algorithm may take huge steps leading to overshooting the minimum of cost function without 
 settling. It fails to converge causing the algorithm to oscillate.
 
-![Big learning rate](resources/big_learning_rate.png)
+![Big learning rate](resource/big_learning_rate.png)
 
 
 ## Final formulas
@@ -112,7 +126,7 @@ learningRate
 \times
 \frac{1}{m}
 \sum_{i=0}^{m-1}
-\bigl(f(x^i) - y^i\bigr)
+\bigl(f(x^i) - x^i\bigr)
 $$
 
 $$
@@ -121,7 +135,7 @@ learningRate
 \times
 \frac{1}{m}
 \sum_{i=0}^{m-1}
-\Bigl(\bigl(f(x^i) - y^i\bigr) \times y^i\Bigr)
+\Bigl(\bigl(f(x^i) - x^i\bigr) \times x^i\Bigr)
 $$
 
 ### Sources
@@ -131,3 +145,4 @@ $$
 - [Google Cloud - What is machine learning (ML)?](https://cloud.google.com/learn/what-is-machine-learning?hl=en)
 - [Stanford CS229: Machine Learning - Linear Regression and Gradient Descent](https://www.youtube.com/watch?v=4b4MUYve_U8)
 - [GeeksforGeeks - What is Gradient Descent](https://www.geeksforgeeks.org/data-science/what-is-gradient-descent/)
+- [Normalized Nerd - Standardization vs Normalization Clearly Explained!](https://www.youtube.com/watch?v=sxEqtjLC0aM)
