@@ -1,7 +1,7 @@
 # Paths names
 TRAINING_FILE = train.py
 PREDICT_FILE = predict.py
-SHARED_VALUES_FILE = shared_values.json
+SHARED_VALUES_FILE = training_results.json
 REQUIREMENTS_FILE = requirements.txt
 VENV_DIR = venv
 
